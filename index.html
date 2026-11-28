@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Swift Local Courier</title>
+<style>
+:root{--bg:#f7f9fc;--surface:#fff;--text:#14213d;--muted:#5a6678;--brand:#1d4ed8;--brand-text:#fff;--line:#e2e8f0;--soft:#eaf0ff;
+box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#0e1424;--surface:#161e33;--text:#eef2fa;--muted:#a3aec4;--brand:#6b93ff;--brand-text:#0e1424;--line:#26304a;--soft:#1b2644}}
+:root[data-theme="dark"]{--bg:#0e1424;--surface:#161e33;--text:#eef2fa;--muted:#a3aec4;--brand:#6b93ff;--brand-text:#0e1424;--line:#26304a;--soft:#1b2644}
+*{box-sizing:border-box}
+html{scroll-padding-top:env(safe-area-inset-top,0px);scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--text);font:16px/1.6 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
+.wrap{max-width:1000px;margin:0 auto;padding:0 20px}
+header{border-bottom:1px solid var(--line);background:var(--surface)}
+nav{display:flex;justify-content:space-between;align-items:center;padding:14px 0;gap:12px;flex-wrap:wrap}
+.logo{font-weight:800;font-size:1.15rem}
+.logo span{color:var(--brand)}
+nav a{color:var(--muted);text-decoration:none;margin-left:18px;font-weight:500}
+nav a:hover{color:var(--brand)}
+.btn{display:inline-block;background:var(--brand);color:var(--brand-text)!important;padding:12px 22px;border-radius:10px;font-weight:700;text-decoration:none;margin-left:0!important}
+.btn.alt{background:transparent;color:var(--brand)!important;border:2px solid var(--brand)}
+.hero{padding:72px 0 64px}
+.hero h1{font-size:clamp(2rem,5vw,3.2rem);line-height:1.15;margin:0 0 16px;max-width:16em}
+.hero p{color:var(--muted);font-size:1.15rem;max-width:34em;margin:0 0 28px}
+.hero .btn+.btn{margin-left:20px!important}
+nav .btn{margin-left:24px!important}
+section{padding:56px 0}
+h2{font-size:1.8rem;margin:0 0 8px}
+.sub{color:var(--muted);margin:0 0 28px}
+.grid{display:grid;gap:18px;grid-template-columns:repeat(auto-fit,minmax(220px,1fr))}
+.card{background:var(--surface);border:1px solid var(--line);border-radius:14px;padding:22px}
+.card h3{margin:8px 0 6px;font-size:1.1rem}
+.card p{margin:0;color:var(--muted)}
+.ico{font-size:1.8rem}
+.band{background:var(--soft)}
+.avatar{width:56px;height:56px;border-radius:50%;background:var(--brand);color:var(--brand-text);display:grid;place-items:center;font-weight:800;font-size:1.3rem}
+.role{color:var(--brand);font-weight:600;font-size:.9rem}
+.contact{text-align:center}
+.contact .btn{margin:6px}
+footer{border-top:1px solid var(--line);padding:24px 0;color:var(--muted);text-align:center;font-size:.9rem;background:var(--surface)}
+</style>
+</head>
+<body>
+<header><div class="wrap"><nav>
+<div class="logo">Swift<span>Courier</span></div>
+<div><a href="#services">Services</a><a href="#team">About</a><a href="#contact" class="btn">Contact us</a></div>
+</nav></div></header>
+
+<div class="wrap hero">
+<h1>Fast, reliable deliveries across the GTA.</h1>
+<p>From documents to packages, we get your items anywhere in the Greater Toronto Area on time and handled with care.</p>
+<a class="btn" href="tel:+14389790100">Call us</a><a class="btn alt" href="#team">Meet the team</a>
+</div>
+
+<section id="services" class="band"><div class="wrap">
+<h2>What we do</h2><p class="sub">Simple, dependable courier service for individuals and businesses throughout the GTA.</p>
+<div class="grid">
+<div class="card"><div class="ico">📦</div><h3>Package delivery</h3><p>Door-to-door delivery for parcels of all sizes anywhere in the Greater Toronto Area.</p></div>
+<div class="card"><div class="ico">⚡</div><h3>Same-day service</h3><p>Need it there today? We prioritize urgent drop-offs and pickups.</p></div>
+<div class="card"><div class="ico">📄</div><h3>Documents</h3><p>Secure handling of important paperwork, contracts and sealed envelopes.</p></div>
+<div class="card"><div class="ico">🏢</div><h3>Business accounts</h3><p>Regular routes and flexible arrangements for local businesses.</p></div>
+</div></div></section>
+
+<section><div class="wrap">
+<h2>Why choose us</h2><p class="sub">A small, owner-run team that treats every delivery as personal.</p>
+<div class="grid">
+<div class="card"><h3>On time</h3><p>We respect your schedule and communicate if anything changes.</p></div>
+<div class="card"><h3>Careful handling</h3><p>Every item is treated as if it were our own.</p></div>
+<div class="card"><h3>Friendly and direct</h3><p>Call us and speak to the people who actually do the work.</p></div>
+</div></div></section>
+
+<section id="team" class="band"><div class="wrap">
+<h2>Meet the team</h2><p class="sub">The people behind every delivery.</p>
+<div class="grid">
+<div class="card"><div class="avatar">N</div><h3>Nabi</h3><div class="role">Owner</div><p>Leads the business and makes sure every customer is looked after.</p></div>
+<div class="card"><div class="avatar">H</div><h3>Harry</h3><div class="role">Co-owner</div><p>Keeps operations running smoothly, from routes to scheduling.</p></div>
+<div class="card"><div class="avatar">S</div><h3>Shabby</h3><div class="role">Team member</div><p>On the road and on the ground, getting your packages there safely.</p></div>
+</div></div></section>
+
+<section id="contact"><div class="wrap contact">
+<h2>Get in touch</h2><p class="sub">Serving the entire Greater Toronto Area. Questions or a delivery to arrange? Give us a call or send an email.</p>
+<a class="btn" href="tel:+14389790100">📞 (438) 979-0100</a>
+<a class="btn alt" href="mailto:hello@example.com">✉️ hello@example.com</a>
+</div></section>
+
+<footer><div class="wrap">© 2026 Swift Courier. All rights reserved.</div></footer>
+</body>
+</html>
